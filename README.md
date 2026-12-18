@@ -37,7 +37,7 @@ Build it. Automate it. Observe it. Improve it.
   OPERATING  K3s · ArgoCD (GitOps) · Prometheus + Grafana · Cloudflare
   LEARNING   Kubernetes operators · internal developer platforms
 
-  updated    2026-12-17 12:59 UTC — auto-refreshed by GitHub Actions
+  updated    2026-12-18 12:42 UTC — auto-refreshed by GitHub Actions
 
 ────────────────────────────────────────────────────────
 ```
